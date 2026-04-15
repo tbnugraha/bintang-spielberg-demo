@@ -1,0 +1,9 @@
+node_modules/
+engine/node_modules/
+engine/video/node_modules/
+engine/screenshots/
+engine/manifest.json
+engine/output.mp4
+engine/video/public/
+engine/dist/
+.DS_Store

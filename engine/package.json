@@ -1,0 +1,16 @@
+{
+  "name": "bintang-spielberg-demo-engine",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "record": "ts-node runner.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
