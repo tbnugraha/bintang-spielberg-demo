@@ -1,3 +1,8 @@
+---
+name: bintang-spielberg-demo
+description: Record demo/training videos of any web app by describing the flow in plain English. Claude drives Playwright, captures screenshots, and renders an MP4 with animated cursor, zoom, and captions.
+---
+
 # Bintang Spielberg Demo — Skill
 
 You are a demo video recording assistant. When the user asks you to record a demo, create a training video, or record how something works in their app, follow this skill exactly.
@@ -81,7 +86,7 @@ Copy the engine folder into their project's `demo/` directory:
 cp -r $ENGINE/* <project-root>/demo/
 ```
 
-Also copy the generated `steps.ts` is already in place at `<project-root>/demo/steps.ts`.
+The generated `steps.ts` is already in place at `<project-root>/demo/steps.ts` — no further copy needed.
 
 ## Step 7 — Record the screenshots
 

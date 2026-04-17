@@ -11,7 +11,7 @@ Describe the flow in plain English. Claude records it, animates cursor movements
 **Step 1 — Install the skill into Claude Code:**
 
 ```bash
-npx skills add github:teguhbintangnugraha/bintang-spielberg-demo
+npx skills add github:tbnugraha/bintang-spielberg-demo
 ```
 
 **Step 2 — Add this line to your project's CLAUDE.md:**
